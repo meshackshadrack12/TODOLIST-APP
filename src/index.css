@@ -55,6 +55,7 @@ body {
   font-size: 2.5rem;
   font-weight: 800;
   background: linear-gradient(to right, var(--primary-blue), var(--primary-red));
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   letter-spacing: -0.025em;
@@ -144,9 +145,9 @@ body {
   color: #94a3b8;
   opacity: 0.7;
 }
-GI
 .task-actions {
   display: flex;
+  flex-direction: row;
   gap: 0.75rem;
 }
 

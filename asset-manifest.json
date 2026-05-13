@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/TODOLIST-APP/static/css/main.ef30b837.css",
+    "main.js": "/TODOLIST-APP/static/js/main.69713ef4.js",
+    "static/js/453.a57673cc.chunk.js": "/TODOLIST-APP/static/js/453.a57673cc.chunk.js",
+    "index.html": "/TODOLIST-APP/index.html",
+    "main.ef30b837.css.map": "/TODOLIST-APP/static/css/main.ef30b837.css.map",
+    "main.69713ef4.js.map": "/TODOLIST-APP/static/js/main.69713ef4.js.map",
+    "453.a57673cc.chunk.js.map": "/TODOLIST-APP/static/js/453.a57673cc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ef30b837.css",
+    "static/js/main.69713ef4.js"
+  ]
+}
